@@ -1,0 +1,40 @@
+const alerts = [
+  {
+    id: 'AL-26-4465',
+    customer: 'XXXX HOLDINGS XX',
+    customerId: 'CIF 060912 • SME',
+    typology: 'Cash-Intensive',
+    score: 69,
+    exposure: '127,000.00 USD',
+    triggered: '16-JUN 14:20',
+    ago: '19h ago',
+    analyst: 'P. Dube',
+    status: 'Investigating',
+  },
+  {
+    id: 'AL-26-4448',
+    customer: 'XXXX TRUST XX',
+    customerId: 'CIF 060450 • SME',
+    typology: 'Rapid Movement',
+    score: 58,
+    exposure: '44,000.00 USD',
+    triggered: '15-JUN 10:14',
+    ago: '2d ago',
+    analyst: 'P. Dube',
+    status: 'Cleared',
+  },
+  {
+    id: 'AL-26-4405',
+    customer: 'XXXX MR XXX',
+    customerId: 'CIF 071633 • SME',
+    typology: 'Rapid Movement',
+    score: 55,
+    exposure: '33,000.00 ZWG',
+    triggered: '10-JUN 11:18',
+    ago: '7d ago',
+    analyst: '—',
+    status: 'New',
+  },
+];
+
+export default alerts;

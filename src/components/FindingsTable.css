@@ -1,0 +1,108 @@
+.findings-table-wrap {
+  overflow-x: auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.findings-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 920px;
+}
+
+.findings-table th,
+.findings-table td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+.findings-table th {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  background: #f8fafc;
+}
+
+.findings-table__finding strong {
+  display: block;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.severity-badge,
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 5px 9px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.severity-badge--critical {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.severity-badge--high {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.severity-badge--medium {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.severity-badge--low {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status-badge--open {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.status-badge--progress {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.status-badge--monitoring {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.status-badge--closed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.remediation-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.remediation-bar {
+  width: 100px;
+  height: 8px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.remediation-bar__fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #2563eb 0%, #38bdf8 100%);
+}

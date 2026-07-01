@@ -1,0 +1,169 @@
+.cases-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cases-page__stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.cases-page__panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.cases-table-wrapper {
+  overflow-x: auto;
+}
+
+.cases-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cases-table th,
+.cases-table td {
+  padding: 14px 10px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+.cases-table th {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #f8fafc;
+  background: #0f172a;
+}
+
+.cases-table td {
+  color: #334155;
+}
+
+.cases-table__case strong,
+.cases-table__subject strong {
+  display: block;
+  color: #0f172a;
+  font-size: 0.95rem;
+}
+
+.cases-table__case span,
+.cases-table__subject span {
+  display: block;
+  color: #64748b;
+  font-size: 0.84rem;
+  margin-top: 4px;
+}
+
+.cases-table__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.risk-badge,
+.status-badge,
+.due-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.risk-badge--critical {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.risk-badge--high {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.risk-badge--medium {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.status-badge--mlro-review,
+.status-badge--escalated {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.status-badge--investigating {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.status-badge--closed {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.sar-badge--drafting {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.sar-badge--pending,
+.sar-badge--under-assessment {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.sar-badge--filed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.sar-badge--not-required {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+.due-badge--late {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.due-badge--today {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.due-badge--upcoming {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.cases-page__footer {
+  color: #64748b;
+  font-size: 0.92rem;
+  padding: 0 2px;
+}
+
+@media (max-width: 960px) {
+  .cases-page__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .cases-page__stats {
+    grid-template-columns: 1fr;
+  }
+}

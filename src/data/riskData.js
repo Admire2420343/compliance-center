@@ -1,0 +1,138 @@
+export const riskCards = [
+  {
+    id: 1,
+    title: "Residual Risk",
+    value: "Elevated",
+    percentage: 72,
+    subtitle: "after controls",
+    color: "orange",
+  },
+  {
+    id: 2,
+    title: "Control Coverage",
+    value: "88%",
+    percentage: 88,
+    subtitle: "key controls operating",
+    color: "green",
+  },
+  {
+    id: 3,
+    title: "Screening Coverage",
+    value: "94%",
+    percentage: 94,
+    subtitle: "population screened",
+    color: "blue",
+  },
+  {
+    id: 4,
+    title: "KYC Currency",
+    value: "61%",
+    percentage: 61,
+    subtitle: "reviews in date",
+    color: "gold",
+  },
+];
+
+export const countryRisk = [
+  {
+    id: 1,
+    jurisdiction: "Zimbabwe (Domestic)",
+    rating: "Medium",
+    exposure: "68%",
+    basis: "Domestic operations",
+  },
+  {
+    id: 2,
+    jurisdiction: "South Africa",
+    rating: "Medium",
+    exposure: "11%",
+    basis: "Trade & remittance corridor",
+  },
+  {
+    id: 3,
+    jurisdiction: "United Kingdom",
+    rating: "Low",
+    exposure: "7%",
+    basis: "Diaspora inflows",
+  },
+  {
+    id: 4,
+    jurisdiction: "United Arab Emirates",
+    rating: "High",
+    exposure: "4%",
+    basis: "Trade finance, greylist",
+  },
+  {
+    id: 5,
+    jurisdiction: "Mozambique",
+    rating: "High",
+    exposure: "3%",
+    basis: "Cash corridor, porous border",
+  },
+  {
+    id: 6,
+    jurisdiction: "United States",
+    rating: "Low",
+    exposure: "3%",
+    basis: "Correspondent (USD clearing)",
+  },
+  {
+    id: 7,
+    jurisdiction: "Mauritius",
+    rating: "High",
+    exposure: "2%",
+    basis: "Offshore structures",
+  },
+  {
+    id: 8,
+    jurisdiction: "DRC",
+    rating: "Critical",
+    exposure: "2%",
+    basis: "Conflict minerals, high-risk",
+  },
+];
+
+export const segmentRisk = [
+  {
+    id: 1,
+    segment: "Retail",
+    score: 17,
+    width: "76%",
+    color: "#991B1B",
+  },
+  {
+    id: 2,
+    segment: "SME",
+    score: 21,
+    width: "92%",
+    color: "#991B1B",
+  },
+  {
+    id: 3,
+    segment: "Corporate",
+    score: 21,
+    width: "92%",
+    color: "#991B1B",
+  },
+  {
+    id: 4,
+    segment: "Private",
+    score: 12,
+    width: "56%",
+    color: "#B45309",
+  },
+  {
+    id: 5,
+    segment: "Non-Resident",
+    score: 22,
+    width: "100%",
+    color: "#991B1B",
+  },
+  {
+    id: 6,
+    segment: "Correspondent",
+    score: 16,
+    width: "70%",
+    color: "#991B1B",
+  },
+];

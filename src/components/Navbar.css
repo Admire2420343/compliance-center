@@ -1,0 +1,146 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 24px;
+  margin-left: -20px;
+  margin-top: 0;
+  background: linear-gradient(90deg, #07111f 0%, #0d2038 100%);
+  color: #f8fbff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar__left,
+.navbar__center,
+.navbar__right {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.navbar__title {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.navbar__subtitle {
+  font-size: 0.84rem;
+  color: #8ba3c0;
+}
+
+.navbar__center {
+  flex: 1;
+  justify-content: center;
+}
+
+.navbar__search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: min(560px, 100%);
+  padding: 11px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar__search-icon {
+  color: #8bb9ff;
+  font-size: 0.95rem;
+}
+
+.navbar__search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #f8fbff;
+  font-size: 0.95rem;
+}
+
+.navbar__search input::placeholder {
+  color: #8ba3c0;
+}
+
+.navbar__right {
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.navbar__badge {
+  padding: 8px 12px;
+  border-radius: 999px;
+
+  background: rgba(52, 211, 153, 0.16);
+  color: #7ef0c2;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  position: relative;
+
+  /* important for inner border */
+  overflow: hidden;
+}
+.navbar__badge::after {
+  content: "";
+  position: absolute;
+  inset: 2px; /* controls how "inside" the line is */
+
+  border-radius: 999px;
+  border: 1px solid rgba(250, 204, 21, 0.8); /* gold line */
+
+  pointer-events: none;
+}
+
+.navbar__date {
+  color: #dfe8f5;
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .navbar__center {
+    order: 3;
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .navbar__search {
+    width: 100%;
+  }
+}
+
+
+.navbar__search {
+  transition: all 0.25s ease;
+}
+
+.navbar__search:focus-within {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #facc15; /* yellow */
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.25);
+  transform: translateY(-1px);
+}
